@@ -23,6 +23,12 @@ Tôi xây dựng hệ thống điểm danh và hỗ trợ kiểm tra học sinh 
 
 Luồng nghiệp vụ đi từ **READY → PICKUP → DROP OFF → CHECK BUS → ALL DONE**. Nếu còn học sinh hoặc chưa xác nhận kiểm tra cuối xe, hệ thống giữ trạng thái cảnh báo. Chi tiết thao tác, kết nối chân và định dạng file SD nằm trong [hướng dẫn CubeIDE](HUONG_DAN_CUBEIDE.md).
 
+## Sơ đồ đấu dây
+
+![Sơ đồ đấu dây Smart School Bus](docs/SmartSchoolBus_Wiring.png)
+
+Chỉ nối dây 3V3 từ ST-LINK khi dùng ST-LINK cấp nguồn; ngắt dây này khi kit được cấp nguồn riêng.
+
 ## Cài đặt và nạp firmware
 
 1. Clone repo vào đường dẫn không dấu, ví dụ `D:/Projects/SmartSchoolBus`.
